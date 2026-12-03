@@ -311,12 +311,13 @@ All three relationships are active, so a class, section or student selection fil
 
 **Screenshot 1 — Student Overview**
 
-![C:\Users\gosai\OneDrive\Documents\red&whitematerialrequiredforprojectsandall\practical exam\images\page 1]
+
+
 
 
 **Screenshot 2 — Student Profile (Drillthrough)**
 
-![C:\Users\gosai\OneDrive\Documents\red&whitematerialrequiredforprojectsandall\practical exam\images\page 2]
+
 ---
 
 
