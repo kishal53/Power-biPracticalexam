@@ -234,11 +234,7 @@ Access the project explanation video:
 
 Screenshot 1 — Student Overview Student Overview
 
-images/Page 1.png
-
 Screenshot 2 — Student Profile (Drillthrough) Student Profile
-
-images/Page 2.png
 
 ✅ Things to Check Before Submitting
 Page name typo: the first page is named "Sttudents overview" in the file (extra "t"). Rename it to Student Overview.
