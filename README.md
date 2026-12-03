@@ -316,9 +316,6 @@ Access the project explanation video:
 
 
 
-
-
-
 **Screenshot 2 — Student Profile (Drillthrough)**
 
 
