@@ -312,11 +312,13 @@ All three relationships are active, so a class, section or student selection fil
 **Screenshot 1 — Student Overview**
 
 
+<img width="987" height="665" alt="Page 1" src="https://github.com/user-attachments/assets/a4b2e4f0-224a-43a7-ad2b-f3c880310eb1" />
 
 
 
 **Screenshot 2 — Student Profile (Drillthrough)**
 
+<img width="995" height="597" alt="Page 2" src="https://github.com/user-attachments/assets/60215c78-1a1f-4945-86f9-82b0a0cf0973" />
 
 ---
 
