@@ -324,16 +324,7 @@ Access the project explanation video:
 
 ---
 
-## ✅ Things to Check Before Submitting
 
-- **Page name typo:** the first page is named **"Sttudents overview"** in the file (extra "t"). Rename it to *Student Overview*.
-- **Local file paths:** the CSV sources point to a folder on your computer (`...\practical exam\Dataset\`). Update the path if the files move, then refresh.
-- **Performance Category:** only two values exist (Low 28, Medium 972) and there is no High group. Check that the rule behind this column is what you intended.
-- **No date table:** `Attendance[Date]` and `Behavior[Date]` are not linked to a dedicated calendar table, so there are no month or year trend visuals. Add a `DimDate` if you want time analysis.
-- **Unused items:** the `Behavior Count` measure and the `Gender` column are in the model but not used in any visual. Either add a visual for them or remove them.
-- **Synthetic data:** scores are almost uniformly random (mean ≈ 50), so avoid drawing real-world conclusions from them.
-
----
 
 *Made with ❤️ and ☕*
 
