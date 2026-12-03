@@ -304,9 +304,6 @@ All three relationships are active, so a class, section or student selection fil
 
 ## 🔗 Project Files
 
-Access the project explanation video:
-
-📂 [Open Student Performance Project Explanation on Google Drive](#) ← *replace with your link*
 
 ---
 
